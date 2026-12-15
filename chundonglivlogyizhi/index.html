@@ -1,0 +1,1045 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>纯动力vlog一只miko_纯动力vlog一只miko日常记录_纯动力vlog一只miko投稿互动</title>
+<meta name="description" content="纯动力vlog一只miko品牌官网，记录纯动力vlog一只miko的日常影像、创作手记与观众互动，提供更新索引、精选合集与投稿入口。">
+<meta name="keywords" content="纯动力vlog一只miko,纯动力vlog一只miko日常记录,纯动力vlog一只miko投稿互动">
+<link rel="canonical" href="https://www.chundongli-miko.example/">
+<meta property="og:title" content="纯动力vlog一只miko">
+<meta property="og:description" content="纯动力vlog一只miko的影像日记、创作手记与观众互动区。">
+<meta property="og:type" content="website">
+<style>
+  :root{
+    --brand:#2f6df6;
+    --brand-deep:#1b3fa8;
+    --brand-soft:#e8f0ff;
+    --accent:#ff7a45;
+    --accent-soft:#fff1ea;
+    --ink:#1a2130;
+    --ink-soft:#4a5568;
+    --line:#dfe6f2;
+    --bg:#f6f8fd;
+    --card:#ffffff;
+    --radius:18px;
+    --shadow:0 10px 30px rgba(28,52,110,.10);
+    --maxw:1180px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:var(--brand-deep);text-decoration:none}
+  a:hover{color:var(--brand)}
+  a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
+    outline:3px solid var(--accent);
+    outline-offset:2px;
+    border-radius:6px;
+  }
+  ::selection{background:var(--brand);color:#fff}
+  .wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+  .skip{
+    position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;
+    padding:.6rem 1rem;z-index:99;border-radius:0 0 10px 0;
+  }
+  .skip:focus{left:0}
+
+  /* ---------- 头部导航 ---------- */
+  .site-header{
+    position:sticky;top:0;z-index:50;
+    background:rgba(255,255,255,.92);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .header-inner{
+    display:flex;align-items:center;gap:1rem;
+    justify-content:space-between;
+    min-height:66px;
+  }
+  .logo{
+    display:flex;align-items:center;gap:.55rem;
+    font-weight:800;font-size:1.05rem;letter-spacing:.2px;
+    color:var(--ink);white-space:nowrap;
+  }
+  .logo-mark{
+    width:34px;height:34px;border-radius:11px;flex:none;
+    background:conic-gradient(from 210deg,var(--brand),#6ea8ff,var(--accent),var(--brand));
+    display:grid;place-items:center;color:#fff;font-size:.82rem;font-weight:800;
+    box-shadow:0 6px 14px rgba(47,109,246,.32);
+  }
+  .logo span.lg-txt{color:var(--brand-deep)}
+  .nav-toggle{
+    display:none;border:1px solid var(--line);background:#fff;color:var(--ink);
+    width:44px;height:40px;border-radius:12px;cursor:pointer;
+    align-items:center;justify-content:center;
+  }
+  .nav-toggle svg{width:22px;height:22px}
+  nav.primary ul{
+    display:flex;gap:.35rem;list-style:none;margin:0;padding:0;align-items:center;
+  }
+  nav.primary a{
+    display:block;padding:.5rem .78rem;border-radius:10px;
+    font-size:.92rem;color:var(--ink-soft);font-weight:600;
+    transition:background .2s,color .2s;
+  }
+  nav.primary a:hover{background:var(--brand-soft);color:var(--brand-deep)}
+  nav.primary a.active{background:var(--brand);color:#fff}
+
+  /* ---------- Hero ---------- */
+  .hero{
+    position:relative;overflow:hidden;
+    background:
+      radial-gradient(1100px 520px at 12% -8%, #dbe8ff 0%, transparent 60%),
+      radial-gradient(900px 480px at 92% 6%, #ffe9dd 0%, transparent 58%),
+      linear-gradient(180deg,#fbfdff 0%,var(--bg) 100%);
+    padding:3.4rem 0 3rem;
+  }
+  .hero-grid{
+    display:grid;grid-template-columns:1.06fr .94fr;gap:2.6rem;align-items:center;
+  }
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:.45rem;
+    background:#fff;border:1px solid var(--line);color:var(--brand-deep);
+    padding:.32rem .85rem;border-radius:999px;font-size:.8rem;font-weight:700;
+    box-shadow:0 4px 12px rgba(47,109,246,.08);
+  }
+  .eyebrow i{width:7px;height:7px;border-radius:50%;background:var(--accent);display:inline-block}
+  h1{
+    font-size:clamp(1.85rem,4.2vw,2.9rem);
+    line-height:1.28;margin:.9rem 0 .8rem;letter-spacing:-.5px;
+  }
+  h1 em{font-style:normal;color:var(--brand)}
+  .hero-lead{color:var(--ink-soft);font-size:1.02rem;max-width:56ch;margin-bottom:1.4rem}
+  .btn-row{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.4rem}
+  .btn{
+    display:inline-flex;align-items:center;gap:.5rem;
+    padding:.72rem 1.35rem;border-radius:12px;font-weight:700;font-size:.95rem;
+    border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+  }
+  .btn-primary{background:var(--brand);color:#fff;box-shadow:0 10px 22px rgba(47,109,246,.28)}
+  .btn-primary:hover{background:var(--brand-deep);color:#fff;transform:translateY(-2px)}
+  .btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line)}
+  .btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px)}
+  .hero-stats{display:flex;flex-wrap:wrap;gap:1.4rem;padding-top:1.1rem;border-top:1px dashed var(--line)}
+  .hero-stats div strong{display:block;font-size:1.35rem;color:var(--brand-deep);line-height:1.2}
+  .hero-stats div span{font-size:.8rem;color:var(--ink-soft)}
+  .hero-media{position:relative}
+  .hero-media img{
+    border-radius:22px;box-shadow:var(--shadow);
+    aspect-ratio:4/3;object-fit:cover;width:100%;
+    border:1px solid #fff;
+  }
+  .hero-badge{
+    position:absolute;left:-10px;bottom:-14px;
+    background:#fff;border:1px solid var(--line);border-radius:14px;
+    padding:.6rem .9rem;box-shadow:var(--shadow);font-size:.82rem;font-weight:700;
+    display:flex;align-items:center;gap:.5rem;max-width:78%;
+  }
+  .hero-badge i{width:9px;height:9px;border-radius:50%;background:#26c281}
+
+  /* ---------- 通用 section ---------- */
+  section{padding:3.2rem 0}
+  .sec-head{max-width:66ch;margin-bottom:1.8rem}
+  .sec-head h2{font-size:clamp(1.35rem,2.6vw,1.85rem);margin:.2rem 0 .55rem;letter-spacing:-.3px}
+  .sec-head p{color:var(--ink-soft);margin:0;font-size:.98rem}
+  .kicker{
+    font-size:.78rem;font-weight:800;letter-spacing:1.6px;
+    color:var(--accent);text-transform:uppercase;
+  }
+
+  /* ---------- 关于 ---------- */
+  .about{
+    display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center;
+  }
+  .about-media img{border-radius:20px;box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover}
+  .about-text h2{margin-top:.2rem}
+  .about-text p{color:var(--ink-soft);font-size:.97rem}
+  .tagline{
+    margin:1.2rem 0 0;padding:.9rem 1.1rem;border-left:4px solid var(--brand);
+    background:#fff;border-radius:0 14px 14px 0;font-size:.93rem;color:var(--ink);
+    box-shadow:0 6px 18px rgba(28,52,110,.06);
+  }
+  .pill-list{display:flex;flex-wrap:wrap;gap:.5rem;list-style:none;padding:0;margin:1.1rem 0 0}
+  .pill-list li{
+    background:var(--brand-soft);color:var(--brand-deep);border-radius:999px;
+    padding:.3rem .85rem;font-size:.82rem;font-weight:600;
+  }
+
+  /* ---------- 筛选/搜索 ---------- */
+  .filter-bar{
+    display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;
+    background:#fff;border:1px solid var(--line);border-radius:16px;
+    padding:.85rem 1rem;box-shadow:0 6px 18px rgba(28,52,110,.06);margin-bottom:1.5rem;
+  }
+  .tags{display:flex;flex-wrap:wrap;gap:.45rem}
+  .tag-btn{
+    border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+    padding:.4rem .9rem;border-radius:999px;font-size:.84rem;font-weight:600;
+    cursor:pointer;transition:all .18s;
+  }
+  .tag-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+  .tag-btn[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+  .search-box{position:relative;flex:1 1 240px;max-width:330px}
+  .search-box input{
+    width:100%;padding:.6rem .9rem .6rem 2.3rem;border:1px solid var(--line);
+    border-radius:12px;font-size:.9rem;background:#fbfdff;color:var(--ink);
+  }
+  .search-box svg{
+    position:absolute;left:.75rem;top:50%;transform:translateY(-50%);
+    width:16px;height:16px;color:#8b98ad;
+  }
+  .result-note{font-size:.82rem;color:var(--ink-soft);margin:0 0 1rem}
+
+  /* ---------- 卡片网格 ---------- */
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    overflow:hidden;display:flex;flex-direction:column;
+    transition:transform .2s,box-shadow .2s,border-color .2s;
+  }
+  .card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c9d9f8}
+  .card:focus-within{border-color:var(--brand)}
+  .card-img{position:relative;overflow:hidden;aspect-ratio:16/10;background:#eef3fb}
+  .card-img img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+  .card:hover .card-img img{transform:scale(1.05)}
+  .card-tag{
+    position:absolute;top:.7rem;left:.7rem;background:rgba(255,255,255,.94);
+    color:var(--brand-deep);font-size:.74rem;font-weight:700;padding:.22rem .7rem;
+    border-radius:999px;border:1px solid var(--line);
+  }
+  .card-body{padding:1rem 1.1rem 1.1rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+  .card-body h3{margin:0;font-size:1.03rem;line-height:1.45}
+  .card-body p{margin:0;font-size:.88rem;color:var(--ink-soft);flex:1}
+  .card-meta{display:flex;align-items:center;gap:.55rem;font-size:.78rem;color:#7b879c}
+  .card-actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.35rem}
+  .mini-btn{
+    display:inline-flex;align-items:center;gap:.35rem;
+    border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+    padding:.32rem .72rem;border-radius:10px;font-size:.8rem;font-weight:600;
+    cursor:pointer;transition:all .18s;
+  }
+  .mini-btn:hover{border-color:var(--brand);color:var(--brand-deep);background:var(--brand-soft)}
+  .mini-btn.liked{background:var(--accent-soft);border-color:#ffc4ab;color:#d1481b}
+  .mini-btn.saved{background:var(--brand-soft);border-color:#bcd1ff;color:var(--brand-deep)}
+  .empty-state{
+    grid-column:1/-1;text-align:center;padding:2.4rem 1rem;background:#fff;
+    border:1px dashed var(--line);border-radius:var(--radius);color:var(--ink-soft);
+  }
+
+  /* ---------- 时间线 ---------- */
+  .timeline{list-style:none;margin:0;padding:0;position:relative}
+  .timeline::before{
+    content:"";position:absolute;left:9px;top:6px;bottom:6px;width:2px;
+    background:linear-gradient(180deg,var(--brand),#cfe0ff);border-radius:2px;
+  }
+  .timeline li{
+    position:relative;padding:0 0 1.5rem 2.2rem;
+  }
+  .timeline li::before{
+    content:"";position:absolute;left:3px;top:.55rem;width:14px;height:14px;
+    border-radius:50%;background:#fff;border:3px solid var(--brand);
+  }
+  .timeline time{
+    display:inline-block;font-size:.78rem;font-weight:800;color:var(--brand-deep);
+    background:var(--brand-soft);padding:.15rem .6rem;border-radius:999px;margin-bottom:.3rem;
+  }
+  .timeline h3{margin:.1rem 0 .25rem;font-size:1rem}
+  .timeline p{margin:0;font-size:.9rem;color:var(--ink-soft)}
+
+  /* ---------- 数据/特色 ---------- */
+  .features{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+  .feature{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.4rem 1.3rem;transition:transform .2s,box-shadow .2s;
+  }
+  .feature:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+  .feature .ico{
+    width:44px;height:44px;border-radius:13px;display:grid;place-items:center;
+    background:var(--brand-soft);color:var(--brand-deep);margin-bottom:.8rem;font-size:1.1rem;
+  }
+  .feature h3{margin:0 0 .4rem;font-size:1.02rem}
+  .feature p{margin:0;font-size:.89rem;color:var(--ink-soft)}
+
+  /* ---------- 互动评论区 ---------- */
+  .interact{display:grid;grid-template-columns:1.15fr .85fr;gap:1.6rem;align-items:start}
+  .panel{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.3rem;box-shadow:0 6px 18px rgba(28,52,110,.05);
+  }
+  .panel h3{margin:.1rem 0 .8rem;font-size:1.05rem}
+  .comment{
+    border:1px solid var(--line);border-radius:14px;padding:.85rem 1rem;margin-bottom:.75rem;
+    transition:border-color .2s,background .2s;
+  }
+  .comment:hover{border-color:#c9d9f8;background:#fafcff}
+  .comment .c-head{display:flex;align-items:center;gap:.5rem;font-size:.85rem;font-weight:700}
+  .avatar{
+    width:28px;height:28px;border-radius:50%;flex:none;display:grid;place-items:center;
+    background:linear-gradient(135deg,var(--brand),#8fb4ff);color:#fff;font-size:.75rem;font-weight:800;
+  }
+  .comment .c-time{font-weight:500;color:#8b98ad;font-size:.76rem}
+  .comment p{margin:.4rem 0 .5rem;font-size:.9rem;color:var(--ink-soft)}
+  .c-actions{display:flex;gap:.4rem;flex-wrap:wrap}
+  .hidden-text{display:none}
+  .hidden-text.show{display:block}
+
+  textarea{
+    width:100%;border:1px solid var(--line);border-radius:12px;padding:.7rem .85rem;
+    font-family:inherit;font-size:.9rem;resize:vertical;min-height:92px;background:#fbfdff;color:var(--ink);
+  }
+  .form-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:.7rem;align-items:center}
+  .hint{font-size:.78rem;color:#8b98ad}
+
+  /* ---------- FAQ ---------- */
+  .faq-list{list-style:none;margin:0;padding:0;display:grid;gap:.7rem}
+  .faq-item{
+    background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;
+  }
+  .faq-q{
+    width:100%;text-align:left;background:#fff;border:0;cursor:pointer;
+    padding:1rem 1.1rem;font-size:.96rem;font-weight:700;color:var(--ink);
+    display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  }
+  .faq-q:hover{background:#fafcff}
+  .faq-q .plus{
+    width:22px;height:22px;flex:none;border-radius:50%;background:var(--brand-soft);
+    color:var(--brand-deep);display:grid;place-items:center;font-size:.9rem;font-weight:800;
+    transition:transform .25s;
+  }
+  .faq-item.open .faq-q .plus{transform:rotate(45deg)}
+  .faq-a{
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+    padding:0 1.1rem;color:var(--ink-soft);font-size:.9rem;
+  }
+  .faq-item.open .faq-a{max-height:320px;padding-bottom:1rem}
+
+  /* ---------- 投稿弹窗 / Toast ---------- */
+  .modal-backdrop{
+    position:fixed;inset:0;background:rgba(18,28,48,.5);z-index:80;
+    display:none;align-items:center;justify-content:center;padding:1rem;
+  }
+  .modal-backdrop.show{display:flex}
+  .modal{
+    background:#fff;border-radius:18px;max-width:460px;width:100%;
+    padding:1.5rem;box-shadow:0 24px 60px rgba(10,20,45,.28);
+    animation:pop .22s ease;
+  }
+  @keyframes pop{from{transform:scale(.94);opacity:0}to{transform:scale(1);opacity:1}}
+  .modal h3{margin:0 0 .4rem;font-size:1.1rem}
+  .modal p{font-size:.9rem;color:var(--ink-soft);margin:0 0 1rem}
+  .modal-actions{display:flex;gap:.6rem;justify-content:flex-end;margin-top:1rem}
+  .toast{
+    position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);
+    background:var(--ink);color:#fff;padding:.65rem 1.1rem;border-radius:12px;
+    font-size:.86rem;opacity:0;pointer-events:none;transition:all .28s;z-index:90;
+    box-shadow:0 12px 30px rgba(10,20,45,.3);
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+
+  /* ---------- 回到顶部 ---------- */
+  #toTop{
+    position:fixed;right:18px;bottom:20px;z-index:70;
+    width:46px;height:46px;border-radius:14px;border:1px solid var(--line);
+    background:#fff;color:var(--brand-deep);cursor:pointer;display:grid;place-items:center;
+    box-shadow:0 8px 22px rgba(28,52,110,.16);
+    opacity:0;visibility:hidden;transition:all .25s;
+  }
+  #toTop.show{opacity:1;visibility:visible}
+  #toTop:hover{background:var(--brand);color:#fff;border-color:var(--brand)}
+  #toTop svg{width:20px;height:20px}
+
+  /* ---------- 页脚 ---------- */
+  footer.site-footer{
+    background:#16223a;color:#c9d3e6;padding:2.8rem 0 1.4rem;margin-top:1rem;
+  }
+  .footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+  footer h4{color:#fff;font-size:.95rem;margin:0 0 .8rem}
+  footer p{font-size:.86rem;color:#9fadc7;margin:0 0 .6rem}
+  footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+  footer ul a{color:#c9d3e6;font-size:.87rem}
+  footer ul a:hover{color:#fff}
+  .footer-bottom{
+    border-top:1px solid rgba(255,255,255,.12);margin-top:1.9rem;padding-top:1.1rem;
+    display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.8rem;color:#8b98b8;
+  }
+
+  /* ---------- 响应式 ---------- */
+  @media (max-width:1024px){
+    .hero-grid{grid-template-columns:1fr;gap:2rem}
+    .hero-media{order:-1}
+    .about{grid-template-columns:1fr}
+    .grid{grid-template-columns:repeat(2,1fr)}
+    .features{grid-template-columns:repeat(2,1fr)}
+    .interact{grid-template-columns:1fr}
+    .footer-grid{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:768px){
+    .nav-toggle{display:inline-flex}
+    nav.primary{
+      position:absolute;left:0;right:0;top:66px;
+      background:#fff;border-bottom:1px solid var(--line);
+      box-shadow:0 14px 30px rgba(28,52,110,.10);
+      display:none;padding:.6rem .9rem 1rem;
+    }
+    nav.primary.open{display:block}
+    nav.primary ul{flex-direction:column;align-items:stretch;gap:.2rem}
+    nav.primary a{padding:.75rem .8rem;font-size:.95rem}
+    .hero{padding:2.4rem 0 2.2rem}
+    .grid{grid-template-columns:1fr}
+    .features{grid-template-columns:1fr}
+    .footer-grid{grid-template-columns:1fr}
+    section{padding:2.4rem 0}
+    .filter-bar{padding:.75rem}
+    .search-box{max-width:none}
+    .hero-badge{left:0;bottom:0}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none!important;transition:none!important}
+    html{scroll-behavior:auto}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="纯动力vlog一只miko 首页">
+      <span class="logo-mark" aria-hidden="true">M</span>
+      <span>纯动力<span class="lg-txt">vlog一只miko</span></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav" aria-label="打开或关闭导航菜单">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <nav class="primary" id="primaryNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#about">关于栏目</a></li>
+        <li><a href="#episodes">影像索引</a></li>
+        <li><a href="#timeline">更新手记</a></li>
+        <li><a href="#features">创作理念</a></li>
+        <li><a href="#community">观众互动</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <span class="eyebrow"><i aria-hidden="true"></i>纯动力vlog一只miko · 2026 冬季更新季</span>
+        <h1 id="heroTitle">纯动力<em>vlog</em>一只miko：把日常拍成有劲的影像日记</h1>
+        <p class="hero-lead">
+          这里记录“纯动力vlog一只miko”从清晨出片到深夜剪辑的完整过程：真实的节奏、可复用的方法、以及每一位观众留下的互动。纯动力vlog一只miko 坚持不摆拍、不堆砌，用一支支短片讲清楚一件事——普通的一天也可以被拍得很有动力。
+        </p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#episodes">查看影像索引</a>
+          <button class="btn btn-ghost" type="button" id="openSubmit">投稿我的日常</button>
+        </div>
+        <div class="hero-stats">
+          <div><strong>268</strong><span>期纯动力vlog一只miko影像</span></div>
+          <div><strong>1.9万</strong><span>条观众互动留言</span></div>
+          <div><strong>每周3更</strong><span>稳定更新节奏</span></div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=900&q=70" alt="纯动力vlog一只miko 创作者在清晨窗边调试相机准备开机录制" loading="eager" width="900" height="675">
+        <div class="hero-badge"><i aria-hidden="true"></i>本期正在录制：冬日通勤的十五分钟</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap about">
+      <div class="about-media">
+        <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=900&q=70" alt="纯动力vlog一只miko 的书桌与素材笔记本，记录拍摄计划与剪辑思路" loading="lazy" width="900" height="720">
+      </div>
+      <div class="about-text">
+        <span class="kicker">About the channel</span>
+        <h2 id="aboutTitle">一只能量稳定的miko，和一个不松劲的纯动力vlog</h2>
+        <p>
+          纯动力vlog一只miko 是一个以“行动力”为核心的日常影像账号。每期内容都围绕一个很小的具体动作展开：整理起床后的十分钟、把通勤路上的观察记成三句话、给周末的独处安排一条可执行的路线。账号名字里的“纯动力”，指的是不靠情绪起伏、不靠夸张剪辑推动的那部分动力，它来自固定的作息、清晰的分镜和一次只做一件事的专注。
+        </p>
+        <p>
+          “一只miko”是我们给创作者形象留下的昵称。她不追求完美的出镜，更愿意把镜头摆在真实的桌角、地铁扶手和厨房台面，让观众看到一次拍摄从计划到成片的全部细节。很多朋友说，看纯动力vlog一只miko 最有用的地方，不是某个漂亮的镜头，而是它把“今天要不要动起来”这个难题，拆成了可完成的步骤。
+        </p>
+        <p class="tagline">
+          我们相信：稳定的输出比偶然的爆款更有价值。所以纯动力vlog一只miko 的每条内容都会标注拍摄日期与设备，方便你对照自己的节奏复现。
+        </p>
+        <ul class="pill-list">
+          <li>真实记录</li>
+          <li>可复现方法</li>
+          <li>轻设备出片</li>
+          <li>固定更新</li>
+          <li>观众共创</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="episodes" aria-labelledby="episodesTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Episode index</span>
+        <h2 id="episodesTitle">纯动力vlog一只miko 影像索引</h2>
+        <p>按主题筛选，或直接搜索片名与关键词，找到你想复现的那一期。所有条目都可点赞、收藏，数据会即时更新。</p>
+      </div>
+
+      <div class="filter-bar" role="search">
+        <div class="tags" id="tagGroup" aria-label="主题筛选">
+          <button class="tag-btn" type="button" data-tag="all" aria-pressed="true">全部</button>
+          <button class="tag-btn" type="button" data-tag="日常" aria-pressed="false">日常</button>
+          <button class="tag-btn" type="button" data-tag="出片" aria-pressed="false">出片</button>
+          <button class="tag-btn" type="button" data-tag="剪辑" aria-pressed="false">剪辑</button>
+          <button class="tag-btn" type="button" data-tag="心态" aria-pressed="false">心态</button>
+        </div>
+        <div class="search-box">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.2-3.2"/></svg>
+          <input type="search" id="epSearch" placeholder="搜索：通勤、剪辑、出片…" aria-label="搜索影像条目">
+        </div>
+      </div>
+
+      <p class="result-note" id="resultNote" aria-live="polite">当前显示 6 期内容。</p>
+
+      <div class="grid" id="epGrid">
+        <article class="card" data-tag="日常" data-title="冬日通勤的十五分钟">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1519638399535-1b036603ac77?auto=format&fit=crop&w=700&q=70" alt="纯动力vlog一只miko 在冬日清晨的街道上拍摄通勤镜头" loading="lazy" width="700" height="438">
+            <span class="card-tag">日常</span>
+          </div>
+          <div class="card-body">
+            <h3>冬日通勤的十五分钟</h3>
+            <p>把一段最普通的路拍成有节奏的短片：三个固定机位、两段环境声，以及一条不被打断的行走路线。</p>
+            <div class="card-meta"><span>2026-11-28</span><span>·</span><span>8 分 42 秒</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" data-count="126"><span aria-hidden="true">♥</span> 点赞 <b>126</b></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false"><span aria-hidden="true">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="出片" data-title="用手机完成一支干净的开箱">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1512790182412-b19e6d62bc39?auto=format&fit=crop&w=700&q=70" alt="纯动力vlog一只miko 使用手机支架在桌面拍摄物品开箱画面" loading="lazy" width="700" height="438">
+            <span class="card-tag">出片</span>
+          </div>
+          <div class="card-body">
+            <h3>用手机完成一支干净的开箱</h3>
+            <p>光线不足的室内如何保证画面干净？这一期给出三组补光位置与两种手动曝光参数，附拍摄顺序表。</p>
+            <div class="card-meta"><span>2026-11-25</span><span>·</span><span>11 分 05 秒</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" data-count="98"><span aria-hidden="true">♥</span> 点赞 <b>98</b></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false"><span aria-hidden="true">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="剪辑" data-title="把三小时素材剪成四分钟">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1492724441997-5dc865305da7?auto=format&fit=crop&w=700&q=70" alt="纯动力vlog一只miko 在笔记本上整理时间线草稿准备剪辑" loading="lazy" width="700" height="438">
+            <span class="card-tag">剪辑</span>
+          </div>
+          <div class="card-body">
+            <h3>把三小时素材剪成四分钟</h3>
+            <p>先写旁白再动剪刀。纯动力vlog一只miko 的剪辑法：先定情绪曲线，再按呼吸感分配镜头长度。</p>
+            <div class="card-meta"><span>2026-11-21</span><span>·</span><span>13 分 18 秒</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" data-count="173"><span aria-hidden="true">♥</span> 点赞 <b>173</b></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false"><span aria-hidden="true">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="心态" data-title="不想拍的那天，我做了三件事">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=700&q=70" alt="纯动力vlog一只miko 在窗边休息调整状态，重新找回拍摄动力" loading="lazy" width="700" height="438">
+            <span class="card-tag">心态</span>
+          </div>
+          <div class="card-body">
+            <h3>不想拍的那天，我做了三件事</h3>
+            <p>创作低谷不是失败信号。降低标准、缩短时长、只拍一个动作——这三步让纯动力vlog一只miko 连续更新没断过。</p>
+            <div class="card-meta"><span>2026-11-17</span><span>·</span><span>9 分 27 秒</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" data-count="211"><span aria-hidden="true">♥</span> 点赞 <b>211</b></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false"><span aria-hidden="true">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="日常" data-title="周末独处的厨房四小时">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=700&q=70" alt="纯动力vlog一只miko 在周末厨房里准备食材并架设相机" loading="lazy" width="700" height="438">
+            <span class="card-tag">日常</span>
+          </div>
+          <div class="card-body">
+            <h3>周末独处的厨房四小时</h3>
+            <p>把做饭拍成流程片：备料、下锅、收拾，三个章节之间用环境声过渡，观众说最有治愈感。</p>
+            <div class="card-meta"><span>2026-11-13</span><span>·</span><span>10 分 33 秒</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" data-count="88"><span aria-hidden="true">♥</span> 点赞 <b>88</b></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false"><span aria-hidden="true">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="出片" data-title="用窗光拍一支室内一人食">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1484723091739-30a097e8f929?auto=format&fit=crop&w=700&q=70" alt="纯动力vlog一只miko 利用侧逆窗光拍摄一人食场景" loading="lazy" width="700" height="438">
+            <span class="card-tag">出片</span>
+          </div>
+          <div class="card-body">
+            <h3>用窗光拍一支室内一人食</h3>
+            <p>不用补光灯也能出片。纯动力vlog一只miko 分享窗光角度、白平衡设置和桌面上容易被忽略的三个细节。</p>
+            <div class="card-meta"><span>2026-11-09</span><span>·</span><span>7 分 51 秒</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" data-count="142"><span aria-hidden="true">♥</span> 点赞 <b>142</b></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false"><span aria-hidden="true">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="timeline" aria-labelledby="timelineTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Update log</span>
+        <h2 id="timelineTitle">更新手记：纯动力vlog一只miko 的十二月计划</h2>
+        <p>把每一次拍摄背后的取舍写下来，方便关注纯动力vlog一只miko 的朋友了解内容节奏与筹备进度。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time datetime="2026-12-01">2026-12-01</time>
+          <h3>冬季系列开拍</h3>
+          <p>主题定为“冷天里的小动作”，计划四期，分别记录清晨整理、通勤观察、午间补给与夜间收尾，全程使用轻量设备。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-27">2026-11-27</time>
+          <h3>设备清单更新</h3>
+          <p>纯动力vlog一只miko 把主机位固定为手机加手持稳定器，保留一支小型领夹麦，方便在户外持续收录真实环境音。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-22">2026-11-22</time>
+          <h3>观众共创征集</h3>
+          <p>开放“你的纯动力时刻”留言征集，收到的故事将作为片尾彩蛋出现在十二月第一期，所有采用的故事都会署名。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-15">2026-11-15</time>
+          <h3>剪辑节奏调整</h3>
+          <p>缩短片头，把信息前置，单期时长控制在九分钟以内。测试数据显示完整观看率明显提升，这套节奏会继续沿用。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="features" aria-labelledby="featuresTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Creation notes</span>
+        <h2 id="featuresTitle">纯动力vlog一只miko 的创作理念</h2>
+        <p>我们想做的不是“看起来热闹”的短片，而是看完之后你会愿意起身做点什么的记录。</p>
+      </div>
+      <div class="features">
+        <div class="feature">
+          <div class="ico" aria-hidden="true">◎</div>
+          <h3>一次只拍一件事</h3>
+          <p>纯动力vlog一只miko 每期只保留一个核心动作，避免信息过载。观众记得住，也更容易照着做。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">✳</div>
+          <h3>真实优先于精致</h3>
+          <p>不重拍、不摆拍、不把失败片段藏起来。真实的手忙脚乱，本身就是最好的说服力。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">↻</div>
+          <h3>可复用的方法</h3>
+          <p>每条内容都会给出参数、顺序和时间预算，方便大家把这套拍摄流程搬进自己的日常。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="community" aria-labelledby="communityTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Community</span>
+        <h2 id="communityTitle">观众互动：留下你的纯动力时刻</h2>
+        <p>评论区支持展开阅读、点赞互动与收藏标记。你的留言可能成为纯动力vlog一只miko 下一期的选题来源。</p>
+      </div>
+      <div class="interact">
+        <div class="panel">
+          <h3>最新留言</h3>
+          <div id="commentList">
+            <div class="comment">
+              <div class="c-head"><span class="avatar" aria-hidden="true">林</span> 林小满 <span class="c-time">2026-11-30</span></div>
+              <p class="c-text" data-short="看完通勤那期，第二天真的把手机架在了窗边。">看完通勤那期，第二天真的把手机架在了窗边。</p>
+              <p class="c-text hidden-text">看完通勤那期，第二天真的把手机架在了窗边。以前总觉得要专业设备才能开始，现在发现先开始比什么都重要，纯动力vlog一只miko 的节奏让我不再纠结设备。</p>
+              <div class="c-actions">
+                <button class="mini-btn c-more" type="button">展开全文</button>
+                <button class="mini-btn like-btn" type="button" data-count="34"><span aria-hidden="true">♥</span> 点赞 <b>34</b></button>
+              </div>
+            </div>
+            <div class="comment">
+              <div class="c-head"><span class="avatar" aria-hidden="true">陈</span> 陈叙 <span class="c-time">2026-11-28</span></div>
+              <p class="c-text" data-short="剪辑那期的呼吸感讲得特别清楚。">剪辑那期的呼吸感讲得特别清楚。</p>
+              <p class="c-text hidden-text">剪辑那期的呼吸感讲得特别清楚。照着把三小时的素材压到四分钟，第一次发现自己也能剪出节奏。希望纯动力vlog一只miko 多讲一些音频处理的小技巧。</p>
+              <div class="c-actions">
+                <button class="mini-btn c-more" type="button">展开全文</button>
+                <button class="mini-btn like-btn" type="button" data-count="21"><span aria-hidden="true">♥</span> 点赞 <b>21</b></button>
+              </div>
+            </div>
+            <div class="comment">
+              <div class="c-head"><span class="avatar" aria-hidden="true">周</span> 周迟 <span class="c-time">2026-11-26</span></div>
+              <p class="c-text" data-short="不想拍的那天那期，看完有点被接住了。">不想拍的那天那期，看完有点被接住了。</p>
+              <p class="c-text hidden-text">不想拍的那天那期，看完有点被接住了。原来稳定更新不是每天都状态满分，而是允许自己拍得简单一点。谢谢纯动力vlog一只miko，下周打算把投稿入口用起来。</p>
+              <div class="c-actions">
+                <button class="mini-btn c-more" type="button">展开全文</button>
+                <button class="mini-btn like-btn" type="button" data-count="47"><span aria-hidden="true">♥</span> 点赞 <b>47</b></button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="panel">
+          <h3>写一条留言</h3>
+          <p class="hint">留言会即时出现在上方列表，请保持友善与具体。</p>
+          <textarea id="commentInput" placeholder="分享你的纯动力时刻，或你希望看到的选题…" aria-label="输入留言内容"></textarea>
+          <div class="form-row">
+            <button class="btn btn-primary" type="button" id="addComment">发布留言</button>
+            <span class="hint" id="commentHint" aria-live="polite"></span>
+          </div>
+          <div class="form-row" style="margin-top:1.1rem">
+            <button class="btn btn-ghost" type="button" id="copyLink">复制本页链接</button>
+            <button class="btn btn-ghost" type="button" id="shareBtn">分享给朋友</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">关于纯动力vlog一只miko 的常见问答</h2>
+        <p>点击问题展开答案，覆盖更新频率、设备要求、投稿流程与素材使用等高频疑问。</p>
+      </div>
+      <ul class="faq-list" id="faqList">
+        <li class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">纯动力vlog一只miko 的更新频率是怎样的？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>目前保持每周三次更新，通常在周二、周五与周日发布。冬季系列会额外增加一期月度合集，用来串起整月的镜头与心得。</p></div>
+        </li>
+        <li class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">没有专业设备可以跟拍吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>完全可以。纯动力vlog一只miko 的大部分内容使用手机完成，只需要一个稳定器或三脚架、一支领夹麦，以及一块能反光的白色卡纸做补光。</p></div>
+        </li>
+        <li class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何投稿自己的日常片段？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>点击页面上的“投稿我的日常”按钮填写简短说明即可。我们会优先采纳主题清晰、时长在十五分钟以内、声音清晰的素材，并在片尾标注作者信息。</p></div>
+        </li>
+        <li class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">观众留言会不会被用进节目？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>会。每期结尾的“纯动力时刻”环节会选取三条留言朗读，采用前会通过留言中的联系渠道获得确认，未获确认的内容不会出现在成片中。</p></div>
+        </li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>纯动力vlog一只miko</h4>
+        <p>一个记录行动力的日常影像账号。坚持真实、稳定、可复现，把普通的一天拍成有价值的片段。</p>
+        <p>合作与投稿请联系：hello@chundongli-miko.example</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#about">关于栏目</a></li>
+          <li><a href="#episodes">影像索引</a></li>
+          <li><a href="#timeline">更新手记</a></li>
+          <li><a href="#community">观众互动</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容分类</h4>
+        <ul>
+          <li><a href="#episodes">日常记录系列</a></li>
+          <li><a href="#episodes">轻设备出片</a></li>
+          <li><a href="#episodes">剪辑与节奏</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 纯动力vlog一只miko 官网 · 本站影像内容均为品牌自有或已获授权</span>
+      <span>更新于 2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到页面顶部">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</button>
+
+<div class="modal-backdrop" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal">
+    <h3 id="submitTitle">投稿我的日常</h3>
+    <p>告诉我们你的片段主题、拍摄时长与最想表达的一件事。我们会在一周内通过邮件回复是否选用。</p>
+    <textarea id="submitText" placeholder="例如：早班地铁上的十分钟观察，时长 8 分钟，想表达“把赶路拍成观察”…" aria-label="投稿说明"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" type="button" id="cancelSubmit">取消</button>
+      <button class="btn btn-primary" type="button" id="confirmSubmit">提交</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"纯动力vlog一只miko",
+  "url":"https://www.chundongli-miko.example/",
+  "description":"纯动力vlog一只miko品牌官网，记录纯动力vlog一只miko的日常影像、创作手记与观众互动。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"纯动力vlog一只miko",
+    "url":"https://www.chundongli-miko.example/"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var primaryNav = document.getElementById('primaryNav');
+  navToggle.addEventListener('click', function(){
+    var open = primaryNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  primaryNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      primaryNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      document.querySelectorAll('nav.primary a').forEach(function(a){a.classList.remove('active');});
+      e.target.classList.add('active');
+    }
+  });
+
+  /* ---------- Toast ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2000);
+  }
+
+  /* ---------- 标签筛选 ---------- */
+  var tagGroup = document.getElementById('tagGroup');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#epGrid .card'));
+  var epSearch = document.getElementById('epSearch');
+  var resultNote = document.getElementById('resultNote');
+  var currentTag = 'all';
+  var currentKeyword = '';
+
+  function applyFilter(){
+    var visible = 0;
+    cards.forEach(function(card){
+      var tagOk = currentTag === 'all' || card.dataset.tag === currentTag;
+      var text = (card.dataset.title + ' ' + card.dataset.tag + ' ' + card.textContent).toLowerCase();
+      var kwOk = !currentKeyword || text.indexOf(currentKeyword) > -1;
+      var show = tagOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    resultNote.textContent = '当前显示 ' + visible + ' 期内容。';
+    var empty = document.getElementById('emptyState');
+    if(visible === 0){
+      if(!empty){
+        empty = document.createElement('div');
+        empty.className = 'empty-state';
+        empty.id = 'emptyState';
+        empty.textContent = '没有匹配的影像条目，换个关键词试试，例如“剪辑”或“通勤”。';
+        document.getElementById('epGrid').appendChild(empty);
+      }
+    } else if(empty){
+      empty.remove();
+    }
+  }
+
+  tagGroup.addEventListener('click', function(e){
+    var btn = e.target.closest('.tag-btn');
+    if(!btn) return;
+    tagGroup.querySelectorAll('.tag-btn').forEach(function(b){ b.setAttribute('aria-pressed','false'); });
+    btn.setAttribute('aria-pressed','true');
+    currentTag = btn.dataset.tag;
+    applyFilter();
+  });
+
+  epSearch.addEventListener('input', function(){
+    currentKeyword = epSearch.value.trim().toLowerCase();
+    applyFilter();
+  });
+
+  /* ---------- 点赞（卡片 + 评论） ---------- */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      var b = likeBtn.querySelector('b');
+      var base = parseInt(likeBtn.dataset.count, 10);
+      var liked = likeBtn.classList.toggle('liked');
+      likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      b.textContent = liked ? base + 1 : base;
+      likeBtn.dataset.count = base;
+      toast(liked ? '已点赞，感谢支持纯动力vlog一只miko' : '已取消点赞');
+      return;
+    }
+    var saveBtn = e.target.closest('.save-btn');
+    if(saveBtn){
+      var saved = saveBtn.classList.toggle('saved');
+      saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      saveBtn.innerHTML = saved ? '<span aria-hidden="true">★</span> 已收藏' : '<span aria-hidden="true">☆</span> 收藏';
+      toast(saved ? '已加入收藏，可在影像索引中回看' : '已取消收藏');
+      return;
+    }
+    var cMore = e.target.closest('.c-more');
+    if(cMore){
+      var comment = cMore.closest('.comment');
+      var full = comment.querySelector('.hidden-text');
+      var short = comment.querySelector('.c-text[data-short]');
+      var isOpen = full.classList.toggle('show');
+      short.style.display = isOpen ? 'none' : '';
+      cMore.textContent = isOpen ? '收起全文' : '展开全文';
+      return;
+    }
+  });
+
+  /* ---------- 发布留言 ---------- */
+  var commentInput = document.getElementById('commentInput');
+  var commentList = document.getElementById('commentList');
+  var commentHint = document.getElementById('commentHint');
+  var addComment = document.getElementById('addComment');
+
+  addComment.addEventListener('click', function(){
+    var val = commentInput.value.trim();
+    if(val.length < 4){
+      commentHint.textContent = '留言至少需要 4 个字哦。';
+      commentInput.focus();
+      return;
+    }
+    commentHint.textContent = '已发布，感谢你为纯动力vlog一只miko 留下记录。';
+    var now = new Date();
+    var dateStr = now.getFullYear() + '-' + String(now.getMonth()+1).padStart(2,'0') + '-' + String(now.getDate()).padStart(2,'0');
+    var div = document.createElement('div');
+    div.className = 'comment';
+    div.innerHTML =
+      '<div class="c-head"><span class="avatar" aria-hidden="true">我</span> 新观众 <span class="c-time">' + dateStr + '</span></div>' +
+      '<p class="c-text" data-short=""></p>' +
+      '<p class="c-text hidden-text"></p>' +
+      '<div class="c-actions"><button class="mini-btn c-more" type="button">展开全文</button>' +
+      '<button class="mini-btn like-btn" type="button" data-count="0"><span aria-hidden="true">♥</span> 点赞 <b>0</b></button></div>';
+    var texts = div.querySelectorAll('.c-text');
+    texts[0].textContent = val.length > 22 ? val.slice(0,22) + '…' : val;
+    texts[1].textContent = val;
+    commentList.prepend(div);
+    commentInput.value = '';
+    toast('留言已发布');
+  });
+
+  /* ---------- 复制链接 / 分享 ---------- */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        toast('链接已复制，快去分享纯动力vlog一只miko 吧');
+      }).catch(function(){ toast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      toast('当前浏览器不支持一键复制，请手动复制地址栏链接');
+    }
+  });
+
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({
+        title: '纯动力vlog一只miko',
+        text: '推荐一个记录行动力的日常影像账号：纯动力vlog一只miko',
+        url: window.location.href
+      }).then(function(){ toast('分享已发起'); }).catch(function(){});
+    } else {
+      toast('分享入口已准备好：复制链接后发送给朋友');
+    }
+  });
+
+  /* ---------- FAQ 折叠 ---------- */
+  document.getElementById('faqList').addEventListener('click', function(e){
+    var btn = e.target.closest('.faq-q');
+    if(!btn) return;
+    var item = btn.closest('.faq-item');
+    var open = item.classList.toggle('open');
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+
+  /* ---------- 投稿弹窗 ---------- */
+  var submitModal = document.getElementById('submitModal');
+  var submitText = document.getElementById('submitText');
+  function openModal(){
+    submitModal.classList.add('show');
+    submitText.focus();
+  }
+  function closeModal(){
+    submitModal.classList.remove('show');
+  }
+  document.getElementById('openSubmit').addEventListener('click', openModal);
+  document.getElementById('cancelSubmit').addEventListener('click', closeModal);
+  submitModal.addEventListener('click', function(e){
+    if(e.target === submitModal) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && submitModal.classList.contains('show')) closeModal();
+  });
+  document.getElementById('confirmSubmit').addEventListener('click', function(){
+    var val = submitText.value.trim();
+    if(val.length < 6){
+      toast('请把投稿说明写具体一些');
+      submitText.focus();
+      return;
+    }
+    submitText.value = '';
+    closeModal();
+    toast('投稿已提交，我们会尽快回复');
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); } else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+  </html>
